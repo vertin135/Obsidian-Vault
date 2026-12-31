@@ -1,0 +1,10 @@
+# Obsidian 本地工作区状态（随设备变化，不纳入同步）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace*
+.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
