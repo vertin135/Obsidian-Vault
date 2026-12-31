@@ -78,18 +78,6 @@
   "__obsidianLib": {
     "changelogNotice": {
       "lastSeenVersion": "17.7.0"
-    },
-    "commandSwitches": {
-      "hiddenCommandIds": [
-        "collect-attachments-in-file",
-        "delete-unused-attachments-in-file",
-        "move-attachment-to-proper-folder",
-        "download-network-images-in-file",
-        "rename-attachments-in-file",
-        "go-to-attachment-folder",
-        "go-to-owning-note",
-        "remember-current-name-as-original"
-      ]
     }
   }
 }
