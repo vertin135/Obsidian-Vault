@@ -117,3 +117,4 @@ $$\int_1^{b}\frac{dx}{x^p}=\begin{cases}\dfrac{b^{1-p}-1}{1-p}, & p\neq1\\[2mm]\
 | $\int_1^{+\infty}\dfrac{\sin x}{x^p}dx$ | $p>1$ 绝对收敛；$0<p\le1$ 条件收敛；$p\le0$ 发散 |
 | $\int_0^{+\infty}e^{-ax}dx\ (a>0)$      | 收敛，值为 $\dfrac1a$                     |
 | $\int_0^{+\infty}x^ne^{-x}dx$           | 收敛，值为 $n!$（Gamma 函数）                 |
+![](assets/反常积分pro/IMG-20261231220445817.png)
