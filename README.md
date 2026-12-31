@@ -25,4 +25,3 @@ git push
 `.obsidian/workspace.json`（本机工作区布局）和 `.trash/` 由 `.gitignore` 排除；`.obsidian` 下的其余配置、主题与插件随仓库同步。
 
 远程仓库：[vertin135/Obsidian-Vault](https://github.com/vertin135/Obsidian-Vault)
-![[IMG-20261231204813028.png]]
