@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "assets/{{noteFileName}}",
+  "attachmentFolderPath": "./assets/{{noteFileName}}",
   "attachmentRenameMode": "All",
   "attachmentUnitFolderPaths": [],
   "collectAttachmentUsedByMultipleNotesMode": "Skip",
@@ -27,7 +27,7 @@
   "networkImageDownloadTimeoutInSeconds": 30,
   "orphanAttachmentScanMode": "Listed paths",
   "orphanAttachmentScanPaths": [
-    "assets"
+    "**/assets"
   ],
   "otherNewAttachmentFileName": "",
   "otherNewAttachmentFolderPath": "",
@@ -78,6 +78,18 @@
   "__obsidianLib": {
     "changelogNotice": {
       "lastSeenVersion": "17.7.0"
+    },
+    "commandSwitches": {
+      "hiddenCommandIds": [
+        "collect-attachments-in-file",
+        "delete-unused-attachments-in-file",
+        "move-attachment-to-proper-folder",
+        "download-network-images-in-file",
+        "rename-attachments-in-file",
+        "go-to-attachment-folder",
+        "go-to-owning-note",
+        "remember-current-name-as-original"
+      ]
     }
   }
 }
