@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "assets/images/{{noteFileName}}",
+  "attachmentFolderPath": "assets/{{noteFileName}}",
   "attachmentRenameMode": "Only pasted images",
   "attachmentUnitFolderPaths": [],
   "collectAttachmentUsedByMultipleNotesMode": "Skip",
@@ -25,8 +25,10 @@
   "markdownUrlFormat": "",
   "moveAttachmentToProperFolderUsedByMultipleNotesMode": "CopyAll",
   "networkImageDownloadTimeoutInSeconds": 30,
-  "orphanAttachmentScanMode": "None",
-  "orphanAttachmentScanPaths": [],
+  "orphanAttachmentScanMode": "Listed paths",
+  "orphanAttachmentScanPaths": [
+    "assets"
+  ],
   "otherNewAttachmentFileName": "",
   "otherNewAttachmentFolderPath": "",
   "otherPluginIdsForAttachmentRename": [],
